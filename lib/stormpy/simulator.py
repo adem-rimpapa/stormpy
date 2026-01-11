@@ -331,6 +331,9 @@ class PrismSimulator(Simulator):
     def get_reward_names(self):
         return self._engine.get_reward_names()
 
+    def get_actions(self):
+        return self._engine.get_action_list()
+
 
 def create_simulator(
     model,
